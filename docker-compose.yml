@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:15
+    container_name: asyncsim-postgres
+    environment:
+      POSTGRES_DB: asyncsim
+      POSTGRES_USER: asyncsim
+      POSTGRES_PASSWORD: asyncsim
+    ports:
+      - "5432:5432"
+    volumes:
+      - asyncsim-postgres-data:/var/lib/postgresql/data
+
+volumes:
+  asyncsim-postgres-data:
