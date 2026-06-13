@@ -1,4 +1,4 @@
-# AsyncSim
+# AsyncSim — The WireMock for asynchronous integrations
 
 Created by Akash Kanakari
 
