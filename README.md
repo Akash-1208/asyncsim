@@ -1,5 +1,7 @@
 # AsyncSim
 
+Created by Akash Kanakari
+
 AsyncSim is a configurable asynchronous integration simulator for vendor-style systems. It lets a development team replace an external sandbox with a local Spring Boot service that returns a synchronous response and then emits delayed callbacks or WebSocket/WAMP events.
 
 The project is inspired by warehouse and fleet-controller integrations where a WES calls an AGV or Auto Connector API, then receives mission lifecycle events asynchronously.
@@ -227,3 +229,14 @@ Backend compilation requires Maven. If Maven is not installed, install Maven or 
 ```powershell
 mvn test
 ```
+
+
+## License
+
+Copyright © 2026 Akash Kanakari
+
+All Rights Reserved.
+
+This project is published for portfolio and evaluation purposes.
+Reuse, redistribution, modification, or commercial use is prohibited
+without explicit written permission from the author.
